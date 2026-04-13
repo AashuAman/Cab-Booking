@@ -1,0 +1,15 @@
+# ZENO — gitignore
+
+# ⚠️ NEVER commit real API keys
+config/api-keys.js
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.code-workspace
+
+# Logs
+*.log

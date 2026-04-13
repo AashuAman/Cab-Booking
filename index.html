@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ZENO — Premium Cab Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">
+      <span class="nav__logo-icon">Z</span>
+      <span class="nav__logo-text">ZENO</span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#fleet">Fleet</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="aggregator.html">Compare Rides</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a href="booking.html" class="btn btn--gold">Book a Ride</a>
+    </div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav__mobile" id="mobileNav">
+    <button class="close-btn" id="mobileClose">✕</button>
+    <a href="#services">Services</a>
+    <a href="#fleet">Fleet</a>
+    <a href="#how">How It Works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="booking.html">Book a Ride</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__grid-overlay"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Premium Rides · Since 2024</p>
+      <h1 class="hero__headline">
+        Move in<br><em>Silence.</em><br>Arrive in<br>Style.
+      </h1>
+      <p class="hero__sub">
+        Luxury cab service designed for those who expect more than just a ride. On-time, every time.
+      </p>
+      <div class="hero__actions">
+        <a href="booking.html" class="btn btn--gold btn--lg">Book Now</a>
+        <a href="#fleet" class="btn btn--outline btn--lg">Explore Fleet</a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__car-wrap">
+        <svg class="hero__car-svg" viewBox="0 0 520 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M60 140 Q80 100 140 85 L210 72 Q260 60 310 65 L390 72 Q440 78 460 105 L480 140 Z" fill="#1a1a1a" stroke="#C9A84C" stroke-width="1.5"/>
+          <path d="M155 85 Q175 50 230 42 L310 38 Q360 40 380 60 L400 85 Z" fill="#111" stroke="#C9A84C" stroke-width="1"/>
+          <path d="M170 83 Q180 55 225 47 L270 43 L270 82 Z" fill="#0a0a0f" stroke="#C9A84C40" stroke-width="0.8"/>
+          <path d="M280 42 L330 43 Q365 48 378 72 L378 82 L280 82 Z" fill="#0a0a0f" stroke="#C9A84C40" stroke-width="0.8"/>
+          <line x1="272" y1="83" x2="272" y2="140" stroke="#C9A84C" stroke-width="0.8" opacity="0.3"/>
+          <circle cx="140" cy="148" r="30" fill="#0d0d0d" stroke="#C9A84C" stroke-width="2"/>
+          <circle cx="140" cy="148" r="18" fill="#1a1a1a" stroke="#C9A84C" stroke-width="1" opacity="0.6"/>
+          <circle cx="140" cy="148" r="6" fill="#C9A84C"/>
+          <circle cx="390" cy="148" r="30" fill="#0d0d0d" stroke="#C9A84C" stroke-width="2"/>
+          <circle cx="390" cy="148" r="18" fill="#1a1a1a" stroke="#C9A84C" stroke-width="1" opacity="0.6"/>
+          <circle cx="390" cy="148" r="6" fill="#C9A84C"/>
+          <path d="M462 112 L492 116 L492 124 L462 128 Z" fill="#C9A84C" opacity="0.8"/>
+          <ellipse cx="475" cy="120" rx="22" ry="8" fill="#C9A84C" opacity="0.1"/>
+          <rect x="60" y="112" width="12" height="20" rx="2" fill="#C9A84C" opacity="0.5"/>
+          <ellipse cx="265" cy="178" rx="200" ry="8" fill="#C9A84C" opacity="0.05"/>
+          <text x="247" y="135" text-anchor="middle" font-family="'Bebas Neue'" font-size="9" fill="#C9A84C" letter-spacing="3">ZENO</text>
+        </svg>
+        <div class="headlight-beam"></div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span class="hero__scroll-line"></span>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stats__inner">
+      <div class="stat">
+        <span class="stat__num" data-target="12000">0</span><span class="stat__suffix">+</span>
+        <p class="stat__label">Rides Completed</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat__num" data-target="98">0</span><span class="stat__suffix">%</span>
+        <p class="stat__label">On-Time Rate</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat__num" data-target="4">0</span><span class="stat__suffix">.9★</span>
+        <p class="stat__label">Average Rating</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat__num" data-target="24">0</span><span class="stat__suffix">/7</span>
+        <p class="stat__label">Hours Available</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-header">
+      <p class="section-eyebrow">What We Offer</p>
+      <h2 class="section-title">Every Ride,<br>A Statement.</h2>
+    </div>
+    <div class="services__grid">
+      <div class="service-card">
+        <div class="service-card__icon">
+          <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#C9A84C" stroke-width="1.5"/><path d="M12 24 Q16 16 20 20 Q24 24 28 16" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="13" r="3" fill="#C9A84C"/></svg>
+        </div>
+        <h3>Airport Transfers</h3>
+        <p>Punctual, stress-free rides to and from all major airports. Flight tracking included.</p>
+        <a href="booking.html" class="service-card__link">Book Transfer →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon">
+          <svg viewBox="0 0 40 40" fill="none"><rect x="8" y="12" width="24" height="18" rx="3" stroke="#C9A84C" stroke-width="1.5"/><circle cx="13" cy="30" r="3" fill="#C9A84C"/><circle cx="27" cy="30" r="3" fill="#C9A84C"/><path d="M8 20 L32 20" stroke="#C9A84C" stroke-width="1.2"/><path d="M14 12 L14 8 L26 8 L26 12" stroke="#C9A84C" stroke-width="1.2"/></svg>
+        </div>
+        <h3>Luxury Fleet</h3>
+        <p>Mercedes, BMW, and premium sedans to make every journey an experience worth remembering.</p>
+        <a href="#fleet" class="service-card__link">View Fleet →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon">
+          <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#C9A84C" stroke-width="1.5"/><path d="M20 10 L20 20 L26 26" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Hourly Hire</h3>
+        <p>Keep a driver and car on standby for meetings, events, or a full day of city travel.</p>
+        <a href="booking.html" class="service-card__link">Hire by Hour →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M20 8 L20 32 M8 20 L32 20" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="20" r="12" stroke="#C9A84C" stroke-width="1.5"/><circle cx="20" cy="20" r="5" fill="#C9A84C" opacity="0.3"/></svg>
+        </div>
+        <h3>Outstation Rides</h3>
+        <p>Long-distance travel between cities with experienced drivers and comfortable vehicles.</p>
+        <a href="booking.html" class="service-card__link">Plan Journey →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLEET -->
+  <section class="fleet" id="fleet">
+    <div class="section-header">
+      <p class="section-eyebrow">Our Fleet</p>
+      <h2 class="section-title">Engineered for<br>Excellence.</h2>
+    </div>
+    <div class="fleet__tabs">
+      <button class="fleet__tab active" data-tab="sedan">Sedan</button>
+      <button class="fleet__tab" data-tab="suv">SUV</button>
+      <button class="fleet__tab" data-tab="luxury">Luxury</button>
+    </div>
+    <div class="fleet__panels">
+      <div class="fleet__panel active" id="tab-sedan">
+        <div class="fleet-card">
+          <div class="fleet-card__img">
+            <svg viewBox="0 0 460 200" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;padding:20px;">
+              <path d="M40 140 Q60 96 120 80 L190 66 Q240 54 282 58 L362 68 Q406 75 428 102 L442 140 Z" fill="#1a1a2e" stroke="#C9A84C" stroke-width="1.5"/>
+              <path d="M123 80 Q142 44 196 36 L264 33 Q310 35 330 58 L346 80 Z" fill="#111" stroke="#C9A84C" stroke-width="1"/>
+              <path d="M135 78 Q146 50 190 42 L233 39 L232 77 Z" fill="#0d1117" stroke="#C9A84C40" stroke-width="0.8"/>
+              <path d="M245 38 L292 39 Q322 46 334 68 L334 77 L245 77 Z" fill="#0d1117" stroke="#C9A84C40" stroke-width="0.8"/>
+              <circle cx="108" cy="148" r="26" fill="#0d0d0d" stroke="#C9A84C" stroke-width="2"/>
+              <circle cx="108" cy="148" r="14" fill="#1a1a1a" stroke="#C9A84C60" stroke-width="1"/>
+              <circle cx="108" cy="148" r="5" fill="#C9A84C"/>
+              <circle cx="355" cy="148" r="26" fill="#0d0d0d" stroke="#C9A84C" stroke-width="2"/>
+              <circle cx="355" cy="148" r="14" fill="#1a1a1a" stroke="#C9A84C60" stroke-width="1"/>
+              <circle cx="355" cy="148" r="5" fill="#C9A84C"/>
+              <path d="M428 102 L448 108 L448 120 L428 126 Z" fill="#C9A84C" opacity="0.85"/>
+              <ellipse cx="438" cy="114" rx="16" ry="5" fill="#C9A84C" opacity="0.12"/>
+              <rect x="40" y="108" width="10" height="18" rx="2" fill="#C9A84C" opacity="0.5"/>
+              <ellipse cx="232" cy="172" rx="180" ry="6" fill="#C9A84C" opacity="0.06"/>
+            </svg>
+          </div>
+          <div class="fleet-card__info">
+            <span class="fleet-card__tag">Economy Comfort</span>
+            <h3>Executive Sedan</h3>
+            <p>Toyota Camry · Honda Accord · Hyundai Elantra</p>
+            <ul class="fleet-card__features">
+              <li>4 Passengers</li><li>2 Bags</li><li>AC + Wi-Fi</li><li>USB Charging</li>
+            </ul>
+            <div class="fleet-card__price">
+              <span class="price">₹299</span><span class="price-sub">/ km onwards</span>
+            </div>
+            <a href="booking.html" class="btn btn--gold">Book Sedan</a>
+          </div>
+        </div>
+      </div>
+      <div class="fleet__panel" id="tab-suv">
+        <div class="fleet-card">
+          <div class="fleet-card__img fleet-card__img--suv">
+            <svg viewBox="0 0 460 200" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;padding:20px;">
+              <path d="M32 142 Q48 88 112 70 L182 56 Q232 44 278 49 L366 60 Q412 68 436 100 L448 142 Z" fill="#0d1520" stroke="#C9A84C" stroke-width="1.5"/>
+              <path d="M115 70 Q132 30 190 22 L270 19 Q318 21 340 50 L358 70 Z" fill="#0a1018" stroke="#C9A84C" stroke-width="1"/>
+              <path d="M128 68 Q140 36 184 28 L230 25 L228 67 Z" fill="#0d1520" stroke="#C9A84C40" stroke-width="0.8"/>
+              <path d="M241 24 L293 25 Q326 32 340 58 L340 67 L241 67 Z" fill="#0d1520" stroke="#C9A84C40" stroke-width="0.8"/>
+              <rect x="32" y="130" width="416" height="12" rx="3" fill="#0a0f18" stroke="#C9A84C30" stroke-width="0.5"/>
+              <circle cx="102" cy="152" r="28" fill="#0a0a0d" stroke="#C9A84C" stroke-width="2"/>
+              <circle cx="102" cy="152" r="15" fill="#151520" stroke="#C9A84C60" stroke-width="1"/>
+              <circle cx="102" cy="152" r="5" fill="#C9A84C"/>
+              <circle cx="366" cy="152" r="28" fill="#0a0a0d" stroke="#C9A84C" stroke-width="2"/>
+              <circle cx="366" cy="152" r="15" fill="#151520" stroke="#C9A84C60" stroke-width="1"/>
+              <circle cx="366" cy="152" r="5" fill="#C9A84C"/>
+              <path d="M436 100 L455 108 L455 122 L436 130 Z" fill="#C9A84C" opacity="0.85"/>
+              <ellipse cx="232" cy="178" rx="185" ry="6" fill="#C9A84C" opacity="0.06"/>
+            </svg>
+          </div>
+          <div class="fleet-card__info">
+            <span class="fleet-card__tag">Family &amp; Groups</span>
+            <h3>Premium SUV</h3>
+            <p>Toyota Fortuner · Innova Crysta · Kia Carnival</p>
+            <ul class="fleet-card__features">
+              <li>7 Passengers</li><li>4 Bags</li><li>AC + Wi-Fi</li><li>Entertainment</li>
+            </ul>
+            <div class="fleet-card__price">
+              <span class="price">₹499</span><span class="price-sub">/ km onwards</span>
+            </div>
+            <a href="booking.html" class="btn btn--gold">Book SUV</a>
+          </div>
+        </div>
+      </div>
+      <div class="fleet__panel" id="tab-luxury">
+        <div class="fleet-card">
+          <div class="fleet-card__img fleet-card__img--luxury">
+            <svg viewBox="0 0 460 200" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;padding:20px;">
+              <path d="M50 138 Q68 96 126 80 L196 67 Q246 56 292 60 L372 69 Q418 77 440 106 L452 138 Z" fill="#1a0a0a" stroke="#C9A84C" stroke-width="1.8"/>
+              <path d="M130 80 Q148 46 202 38 L278 35 Q326 37 346 60 L363 80 Z" fill="#120606" stroke="#C9A84C" stroke-width="1.2"/>
+              <path d="M144 78 Q154 52 196 44 L240 41 L240 77 Z" fill="#0f0505" stroke="#C9A84C40" stroke-width="0.8"/>
+              <path d="M253 40 L303 41 Q336 48 350 70 L350 77 L253 77 Z" fill="#0f0505" stroke="#C9A84C40" stroke-width="0.8"/>
+              <line x1="242" y1="78" x2="242" y2="138" stroke="#C9A84C" stroke-width="0.8" opacity="0.35"/>
+              <line x1="352" y1="82" x2="356" y2="138" stroke="#C9A84C" stroke-width="0.8" opacity="0.35"/>
+              <circle cx="116" cy="146" r="28" fill="#0d0505" stroke="#C9A84C" stroke-width="2.5"/>
+              <circle cx="116" cy="146" r="15" fill="#1a0a0a" stroke="#C9A84C60" stroke-width="1"/>
+              <circle cx="116" cy="146" r="5" fill="#C9A84C"/>
+              <circle cx="366" cy="146" r="28" fill="#0d0505" stroke="#C9A84C" stroke-width="2.5"/>
+              <circle cx="366" cy="146" r="15" fill="#1a0a0a" stroke="#C9A84C60" stroke-width="1"/>
+              <circle cx="366" cy="146" r="5" fill="#C9A84C"/>
+              <path d="M440 106 L458 112 L458 124 L440 130 Z" fill="#C9A84C" opacity="0.9"/>
+              <ellipse cx="450" cy="118" rx="15" ry="5" fill="#C9A84C" opacity="0.15"/>
+              <rect x="50" y="108" width="11" height="19" rx="2" fill="#C9A84C" opacity="0.6"/>
+              <rect x="200" y="122" width="68" height="10" rx="2" fill="#120606" stroke="#C9A84C30" stroke-width="0.6"/>
+              <text x="234" y="131" text-anchor="middle" font-family="'Bebas Neue'" font-size="7" fill="#C9A84C" letter-spacing="3">ZENO</text>
+              <ellipse cx="234" cy="168" rx="180" ry="6" fill="#C9A84C" opacity="0.08"/>
+            </svg>
+          </div>
+          <div class="fleet-card__info">
+            <span class="fleet-card__tag">Top Tier</span>
+            <h3>Luxury Saloon</h3>
+            <p>Mercedes E-Class · BMW 5 Series · Audi A6</p>
+            <ul class="fleet-card__features">
+              <li>4 Passengers</li><li>Leather Seats</li><li>Champagne Bar</li><li>Privacy Glass</li>
+            </ul>
+            <div class="fleet-card__price">
+              <span class="price">₹999</span><span class="price-sub">/ km onwards</span>
+            </div>
+            <a href="booking.html" class="btn btn--gold">Book Luxury</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="section-header">
+      <p class="section-eyebrow">Seamless Process</p>
+      <h2 class="section-title">Three Steps<br>to Your Ride.</h2>
+    </div>
+    <div class="how__steps">
+      <div class="how__step">
+        <div class="how__step-num">01</div>
+        <div class="how__step-content">
+          <h3>Choose Your Ride</h3>
+          <p>Select your vehicle class, pickup point, and destination. Instant fare estimate shown upfront.</p>
+        </div>
+      </div>
+      <div class="how__connector"></div>
+      <div class="how__step">
+        <div class="how__step-num">02</div>
+        <div class="how__step-content">
+          <h3>Confirm &amp; Pay</h3>
+          <p>Secure payment via UPI, card, or cash. Booking confirmation sent instantly to your phone.</p>
+        </div>
+      </div>
+      <div class="how__connector"></div>
+      <div class="how__step">
+        <div class="how__step-num">03</div>
+        <div class="how__step-content">
+          <h3>Ride in Luxury</h3>
+          <p>Your chauffeur arrives on time. Track your ride live. Arrive refreshed and on schedule.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="section-header">
+      <p class="section-eyebrow">Transparent Fares</p>
+      <h2 class="section-title">No Surprises.<br>Just Value.</h2>
+    </div>
+    <div class="pricing__grid">
+      <div class="pricing-card">
+        <p class="pricing-card__tier">Sedan</p>
+        <div class="pricing-card__price"><span>₹299</span>/km</div>
+        <ul>
+          <li>✓ Up to 4 passengers</li>
+          <li>✓ AC + USB charging</li>
+          <li>✓ Free cancellation 1hr prior</li>
+          <li>✓ Real-time tracking</li>
+        </ul>
+        <a href="booking.html" class="btn btn--outline">Select</a>
+      </div>
+      <div class="pricing-card pricing-card--featured">
+        <span class="pricing-card__badge">Most Popular</span>
+        <p class="pricing-card__tier">SUV</p>
+        <div class="pricing-card__price"><span>₹499</span>/km</div>
+        <ul>
+          <li>✓ Up to 7 passengers</li>
+          <li>✓ Wi-Fi + entertainment</li>
+          <li>✓ Free cancellation 2hr prior</li>
+          <li>✓ Priority driver allocation</li>
+        </ul>
+        <a href="booking.html" class="btn btn--gold">Select</a>
+      </div>
+      <div class="pricing-card">
+        <p class="pricing-card__tier">Luxury</p>
+        <div class="pricing-card__price"><span>₹999</span>/km</div>
+        <ul>
+          <li>✓ Up to 4 passengers</li>
+          <li>✓ Leather + refreshments</li>
+          <li>✓ Free cancellation anytime</li>
+          <li>✓ Personal concierge</li>
+        </ul>
+        <a href="booking.html" class="btn btn--outline">Select</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="section-header">
+      <p class="section-eyebrow">Happy Riders</p>
+      <h2 class="section-title">Loved by<br>Thousands.</h2>
+    </div>
+    <div class="testimonials__track" id="testimonialTrack">
+      <div class="testimonial-card">
+        <div class="testimonial-card__stars">★★★★★</div>
+        <p>"Booked a last-minute airport transfer at 4am. Driver was there in 12 minutes, car was immaculate. ZENO is my only cab service from now on."</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar">AR</div>
+          <div><strong>Aryan Raj</strong><span>Pune</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-card__stars">★★★★★</div>
+        <p>"The Mercedes ride was an experience in itself. Cool, quiet, leather seats, and the driver was a complete professional. Worth every rupee."</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar">PS</div>
+          <div><strong>Priya Sharma</strong><span>Mumbai</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-card__stars">★★★★★</div>
+        <p>"Used ZENO for a corporate client pickup. The attention to detail was incredible — even had chilled water bottles in the back. Absolute 10/10."</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar">KM</div>
+          <div><strong>Kunal Mehta</strong><span>Delhi</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-card__stars">★★★★★</div>
+        <p>"Best outstation cab service I've ever used. Hygienic, spacious, and the fare was exactly what was quoted — not a rupee more."</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar">SP</div>
+          <div><strong>Sneha Patil</strong><span>Nashik</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonials__dots" id="testimonialDots"></div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-strip">
+    <div class="cta-strip__inner">
+      <div>
+        <h2>Ready to ride in style?</h2>
+        <p>Book your ZENO experience today. No hidden charges. No compromise.</p>
+      </div>
+      <a href="booking.html" class="btn btn--gold btn--lg">Book Your Ride →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="nav__logo">
+          <span class="nav__logo-icon">Z</span>
+          <span class="nav__logo-text">ZENO</span>
+        </div>
+        <p>Premium cab service crafted for comfort, reliability, and style.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Airport Transfer</a></li>
+          <li><a href="#">Hourly Hire</a></li>
+          <li><a href="#">Outstation</a></li>
+          <li><a href="#">Corporate</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h4>Get in Touch</h4>
+        <p>📞 +91 98765 43210</p>
+        <p>✉️ hello@zeno.cab</p>
+        <p>📍 Pune, Maharashtra</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2024 ZENO Premium Rides. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

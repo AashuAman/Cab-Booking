@@ -1,0 +1,65 @@
+/* ═══════════════════════════════════════════════
+   ZENO — animations.css
+═══════════════════════════════════════════════ */
+
+/* FADE UP (used by steps and fleet panels) */
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(20px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+
+/* FLOAT (hero car) */
+@keyframes float {
+  0%,100% { transform:translateY(0); }
+  50%      { transform:translateY(-10px); }
+}
+
+/* BEAM PULSE (headlight) */
+@keyframes beam-pulse {
+  0%,100% { opacity:0.6; transform:translateY(-50%) rotate(-5deg) scaleX(1); }
+  50%      { opacity:1;   transform:translateY(-50%) rotate(-5deg) scaleX(1.12); }
+}
+
+/* SCROLL LINE */
+@keyframes scroll-line {
+  0%   { transform:scaleY(1);   transform-origin:top;    opacity:1; }
+  50%  { transform:scaleY(0.3); transform-origin:bottom; opacity:0.4; }
+  100% { transform:scaleY(1);   transform-origin:top;    opacity:1; }
+}
+
+/* GRID DRIFT */
+@keyframes grid-drift {
+  0%   { background-position:0 0; }
+  100% { background-position:60px 60px; }
+}
+
+/* DRAW CHECK (success) */
+@keyframes draw-check {
+  to { stroke-dashoffset:0; }
+}
+
+/* PROGRESS STEP PULSE */
+@keyframes pulse-step {
+  0%,100% { box-shadow:0 0 0 0 rgba(201,168,76,0.4); }
+  50%      { box-shadow:0 0 0 8px rgba(201,168,76,0); }
+}
+
+/* SHIMMER (gold text) */
+@keyframes shimmer {
+  0%   { background-position:-200% center; }
+  100% { background-position:200% center; }
+}
+.gold-shimmer {
+  background:linear-gradient(90deg,var(--gold) 20%,var(--gold-light) 50%,var(--gold) 80%);
+  background-size:200% auto;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+  animation:shimmer 3s linear infinite;
+}
+
+/* SERVICE / PRICING CARD HOVER GLOW */
+.service-card:hover,
+.pricing-card:hover {
+  box-shadow:0 0 40px rgba(201,168,76,0.08), 0 20px 60px rgba(0,0,0,0.4);
+}
